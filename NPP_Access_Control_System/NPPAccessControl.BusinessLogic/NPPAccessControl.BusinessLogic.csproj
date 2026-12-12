@@ -1,5 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <ItemGroup>
+    <ProjectReference Include="..\NPPAccessControl.Models\NPPAccessControl.Models.csproj" />
+    <ProjectReference Include="..\NPPAccessControl.DataAccess\NPPAccessControl.DataAccess.csproj" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
