@@ -1,0 +1,2 @@
+﻿using System.Security.Principal;
+namespace NPPAccessControl.CCL.Security; public class Identity : IIdentity { public int UserId { get; } public string Name { get; } public string Role { get; } public string AuthenticationType => "Custom"; public bool IsAuthenticated { get; } public Identity(int userId, string name, string role) { UserId = userId; Name = name; Role = role; IsAuthenticated = userId > 0 && !string.IsNullOrWhiteSpace(name) && !string.IsNullOrWhiteSpace(role); } }
