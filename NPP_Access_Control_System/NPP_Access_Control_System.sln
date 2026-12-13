@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPPAccessControl.CCL", "NPP
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPPAccessControl.BusinessLogic.Tests", "NPPAccessControl.BusinessLogic.Tests\NPPAccessControl.BusinessLogic.Tests.csproj", "{CC35C7F4-F44A-4A97-B566-F8ED16A7082E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPPAccessControl.ConsoleApp", "NPPAccessControl.ConsoleApp\NPPAccessControl.ConsoleApp.csproj", "{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -111,6 +113,18 @@ Global
 		{CC35C7F4-F44A-4A97-B566-F8ED16A7082E}.Release|x64.Build.0 = Release|Any CPU
 		{CC35C7F4-F44A-4A97-B566-F8ED16A7082E}.Release|x86.ActiveCfg = Release|Any CPU
 		{CC35C7F4-F44A-4A97-B566-F8ED16A7082E}.Release|x86.Build.0 = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|x64.Build.0 = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Debug|x86.Build.0 = Debug|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|x64.ActiveCfg = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|x64.Build.0 = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|x86.ActiveCfg = Release|Any CPU
+		{F45D5CE7-4B8F-4C54-A140-9847E949DC5B}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
