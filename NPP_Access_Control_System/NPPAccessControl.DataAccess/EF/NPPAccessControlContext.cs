@@ -45,5 +45,35 @@ public class NPPAccessControlContext : DbContext
         modelBuilder.Entity<User>()
             .HasIndex(x => x.Username)
             .IsUnique();
+
+        modelBuilder.Entity<Pass>()
+            .HasOne(x => x.Person)
+            .WithMany(x => x.Passes)
+            .HasForeignKey(x => x.PersonId);
+
+        modelBuilder.Entity<PassAccessZone>()
+            .HasOne(x => x.Pass)
+            .WithMany(x => x.PassAccessZones)
+            .HasForeignKey(x => x.PassId);
+
+        modelBuilder.Entity<PassAccessZone>()
+            .HasOne(x => x.AccessZone)
+            .WithMany(x => x.PassAccessZones)
+            .HasForeignKey(x => x.ZoneId);
+
+        modelBuilder.Entity<AccessRecord>()
+            .HasOne(x => x.Pass)
+            .WithMany(x => x.AccessRecords)
+            .HasForeignKey(x => x.PassId);
+
+        modelBuilder.Entity<AccessRecord>()
+            .HasOne(x => x.AccessZone)
+            .WithMany(x => x.AccessRecords)
+            .HasForeignKey(x => x.ZoneId);
+
+        modelBuilder.Entity<AccessRecord>()
+            .HasOne(x => x.User)
+            .WithMany(x => x.AccessRecords)
+            .HasForeignKey(x => x.UserId);
     }
 }
