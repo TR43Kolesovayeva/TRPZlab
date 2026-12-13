@@ -3,6 +3,11 @@
   <ItemGroup>
     <ProjectReference Include="..\NPPAccessControl.Models\NPPAccessControl.Models.csproj" />
     <ProjectReference Include="..\NPPAccessControl.DataAccess\NPPAccessControl.DataAccess.csproj" />
+    <ProjectReference Include="..\NPPAccessControl.CCL\NPPAccessControl.CCL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="17.0.0" />
   </ItemGroup>
 
   <PropertyGroup>

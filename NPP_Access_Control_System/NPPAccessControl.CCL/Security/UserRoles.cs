@@ -1,0 +1,1 @@
+﻿namespace NPPAccessControl.CCL.Security; public static class UserRoles { public const string PassOfficeEmployee = "PassOfficeEmployee"; public const string CheckpointOperator = "CheckpointOperator"; public const string SecurityManager = "SecurityManager"; }
